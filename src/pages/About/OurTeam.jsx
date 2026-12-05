@@ -18,7 +18,7 @@ const OurTeam = () => {
                 <img 
                   src={member.image} 
                   alt={member.name}
-                  className={`w-full h-full object-cover ${member.name === 'Emanuel Luanda' ? 'object-[center_18%]' : 'object-center'}`}
+                  className={`w-full h-full object-cover ${member.name === 'Emanuel Lwanda' ? 'object-[center_18%]' : 'object-center'}`}
                   onError={(e) => {
                     e.target.style.display = 'none';
                     e.target.parentElement.innerHTML = `
@@ -37,7 +37,7 @@ const OurTeam = () => {
             <div className="p-6">
               <h3 className="text-xl font-bold text-gray-900 mb-1">{member.name}</h3>
               <p className="text-iphrd-green font-semibold mb-3">{member.position}</p>
-              <p className="text-gray-600 text-sm text-justify">{member.bio}</p>
+              <p className="text-gray-600 text-sm">{member.bio}</p>
             </div>
           </div>
         ))}
@@ -70,9 +70,9 @@ const teamMembers = [
   {
     icon: "👨‍💼",
     image: emanuelImage,
-    name: "Emanuel Luanda",
+    name: "Emanuel Lwanda",
     position: "Programs Officer",
-    bio: "Emanuel Lwanda is a programs officer at IPHRD-Africa. Previously, he served as a programme facilitator at the National Federation of Public Benefit Organizations and as an internship trainee at the Eastern Africa Standby Force (EASF). He began as an attachee at the National Federation of PBOs. He holds a Bachelor of Arts in International Relations and Diplomacy from Zetech University."
+    bio: "International relations and diplomacy professional with experience in peacebuilding, conflict analysis, holistic protection, project implementation, situational analysis, and monitoring and evaluation. Dedicated to advancing inclusive, sustainable peace, human rights, and meaningful impact across communities."
   },
   {
     icon: "👨‍💻",

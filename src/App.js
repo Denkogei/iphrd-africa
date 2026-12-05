@@ -38,7 +38,7 @@ import National from './pages/Engagement/National';
 import Community from './pages/Engagement/Community';
 import YouthPeaceIndex from './pages/Programmes/YouthPeaceIndex';
 import Publications from './pages/Publications';
-
+import SupportYouthPeace from './pages/Programmes/SupportYouthPeace';
 
 
 // Import Admin components
@@ -123,6 +123,7 @@ function App() {
         <Route path="/young-african-peacemakers" element={<Layout><YoungAfricanPeacemakers /></Layout>} />
         <Route path="/young-citizens-journalist" element={<Layout><YoungCitizensJournalist /></Layout>} />
         <Route path="/opportunities/:id" element={<Layout><JobDetails /></Layout>} />
+        <Route path="/support-youth-peace" element={<Layout><SupportYouthPeace /></Layout>} />
 
         {/* Public Routes - Get Involved */}
         <Route path="/opportunities" element={<Layout><Opportunities /></Layout>} />

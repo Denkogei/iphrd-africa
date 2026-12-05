@@ -94,7 +94,8 @@ const Navbar = () => {
         { name: "Young Women Mediation Network", path: "https://ywm-network.iphrdafrica.org/", external: true },
         { name: "Young African Peacemakers Project", path: "/young-african-peacemakers" },
         { name: "Young Citizens Journalist Project", path: "/young-citizens-journalist" },
-        { name: "Young Women Leaders Mediation Programme", path: "/young-women-leaders-mediation" },
+        { name: "Young Women Leaders Mediation Programme", path: "/young-women-leaders" },
+         { name: "Support to Youth Peace Initiatives", path: "/support-youth-peace" },
         { name: "Youth Peace Index", path: "/youth-peace-index" }
       ]
     },
