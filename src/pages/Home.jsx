@@ -190,7 +190,7 @@ const Hero = () => {
     },
     {
       image: heroImage10,
-      subtitle: "Receiving Intercultural inovation hub award",
+      subtitle: "Receiving Intercultural innovation hub award",
       ctaText: "Read More",
       ctaLink: "/young-african-peacemakers",
       ctaSecondary: "Be Involved",
